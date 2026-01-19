@@ -1,0 +1,20 @@
+# AWS Region
+aws_region = "us-east-1"
+
+# EKS Cluster Configuration
+cluster_name    = "mern-devops-cluster"
+cluster_version = "1.28"
+
+# VPC Configuration
+vpc_cidr = "10.0.0.0/16"
+
+# Environment
+environment = "production"
+
+# Tags
+tags = {
+  Project     = "MERN-DevOps"
+  ManagedBy   = "Terraform"
+  Environment = "production"
+  Owner       = "DevOps-Team"
+}
